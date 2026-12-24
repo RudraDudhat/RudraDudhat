@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Rudra Dudhat, Java backend developer</title>
+<style>@media (prefers-reduced-motion: reduce) { .dot { display: none; } }</style>
+<rect width="1200" height="300" rx="16" fill="#161320"/>
+<text x="60" y="122" font-size="66" font-weight="700" fill="#f6f1ea">Rudra Dudhat</text>
+<text x="62" y="164" font-size="30" fill="#ff7a5c">Java backend developer</text>
+<text x="62" y="198" font-size="20" fill="#b9afc6">Microservices, real-time systems</text>
+<rect x="62" y="220" width="204" height="38" rx="19" fill="#2b2338"/>
+<circle cx="84" cy="239" r="5" fill="#f6c453"/>
+<text x="100" y="245" font-size="18" fill="#f6c453">Open to SDE roles</text>
+<g fill="none" stroke="#6a5c80" stroke-width="2">
+<path d="M718 150H754"/>
+<path d="M882 150H918"/>
+<path d="M1000 150H1052"/>
+<path d="M1000 150C1030 150 1022 70 1052 70"/>
+<path d="M1000 150C1030 150 1022 230 1052 230"/>
+</g>
+<g fill="#f6c453">
+<circle class="dot" r="6"><animateMotion dur="4.2s" begin="0s" repeatCount="indefinite" path="M654 150H1000C1030 150 1022 70 1052 70H1112"/></circle>
+<circle class="dot" r="6"><animateMotion dur="4.2s" begin="-1.4s" repeatCount="indefinite" path="M654 150H1112"/></circle>
+<circle class="dot" r="6"><animateMotion dur="4.2s" begin="-2.8s" repeatCount="indefinite" path="M654 150H1000C1030 150 1022 230 1052 230H1112"/></circle>
+</g>
+<g fill="#2b2338" stroke="#6a5c80" stroke-width="2">
+<rect x="590" y="124" width="128" height="52" rx="8"/>
+<rect x="754" y="124" width="128" height="52" rx="8"/>
+<rect x="1052" y="47" width="120" height="46" rx="8"/>
+<rect x="1052" y="127" width="120" height="46" rx="8"/>
+<rect x="1052" y="207" width="120" height="46" rx="8"/>
+</g>
+<rect x="918" y="124" width="82" height="52" rx="8" fill="#ff7a5c"/>
+<g font-size="18" text-anchor="middle" fill="#f6f1ea">
+<text x="654" y="156">API gateway</text>
+<text x="818" y="156">Quiz service</text>
+<text x="959" y="156" font-weight="700" fill="#2a100a">Kafka</text>
+<text x="1112" y="76">Scoring</text>
+<text x="1112" y="156">Notification</text>
+<text x="1112" y="236">Analytics</text>
+</g>
+</svg>
