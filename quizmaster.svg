@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>QuizMaster Pro grades MCQ, ordering, matching and code questions</title>
+<style>
+.q1 { animation: q1 6s infinite; } .q2 { animation: q2 6s infinite; } .q3 { animation: q3 6s infinite; } .q4 { animation: q4 6s infinite; }
+.bar { transform-box: fill-box; transform-origin: 0 50%; animation: bar 6s linear infinite; }
+@keyframes q1 { 0%, 13% { opacity: 0; } 17%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes q2 { 0%, 33% { opacity: 0; } 37%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes q3 { 0%, 53% { opacity: 0; } 57%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes q4 { 0%, 73% { opacity: 0; } 77%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes bar { 0% { transform: scaleX(0); opacity: 1; } 76%, 94% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { svg * { animation: none !important; } }
+</style>
+<rect width="600" height="220" rx="14" fill="#161320"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#f6f1ea">QuizMaster Pro</text>
+<text x="36" y="88" font-size="19" fill="#b9afc6">AI-generated quizzes, graded automatically</text>
+<g fill="#2b2338" stroke="#6a5c80" stroke-width="2">
+<rect x="36" y="118" width="122" height="44" rx="8"/><rect x="171" y="118" width="122" height="44" rx="8"/><rect x="307" y="118" width="122" height="44" rx="8"/><rect x="442" y="118" width="122" height="44" rx="8"/>
+<circle cx="57" cy="140" r="7"/><circle cx="192" cy="140" r="7"/><circle cx="328" cy="140" r="7"/><circle cx="463" cy="140" r="7"/>
+</g>
+<g font-size="18" fill="#f6f1ea"><text x="72" y="146">MCQ</text><text x="207" y="146">Ordering</text><text x="343" y="146">Matching</text><text x="478" y="146">Code</text></g>
+<g font-size="18" fill="#2b1d05">
+<g class="q1"><rect x="35" y="117" width="124" height="46" rx="9" fill="#f6c453"/><path d="M50 140l5 6l10-12" fill="none" stroke="#2b1d05" stroke-width="3"/><text x="72" y="146">MCQ</text></g>
+<g class="q2"><rect x="170" y="117" width="124" height="46" rx="9" fill="#f6c453"/><path d="M185 140l5 6l10-12" fill="none" stroke="#2b1d05" stroke-width="3"/><text x="207" y="146">Ordering</text></g>
+<g class="q3"><rect x="306" y="117" width="124" height="46" rx="9" fill="#f6c453"/><path d="M321 140l5 6l10-12" fill="none" stroke="#2b1d05" stroke-width="3"/><text x="343" y="146">Matching</text></g>
+<g class="q4"><rect x="441" y="117" width="124" height="46" rx="9" fill="#f6c453"/><path d="M456 140l5 6l10-12" fill="none" stroke="#2b1d05" stroke-width="3"/><text x="478" y="146">Code</text></g>
+</g>
+<rect x="36" y="184" width="528" height="8" rx="4" fill="#2b2338"/>
+<rect class="bar" x="36" y="184" width="528" height="8" rx="4" fill="#ff7a5c"/>
+</svg>
