@@ -1,7 +1,7 @@
 <a href="#featured-projects"><img src="./banner.svg" width="100%" alt="Rudra Dudhat, Java backend developer, open to SDE roles"></a>
 
 <p align="center">
-  <a href="https://linkedin.com/in/dudhat-rudra"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff7a5c?style=for-the-badge&labelColor=161320" alt="LinkedIn"></a>
+  <a href="linkedin.com/in/dudhat-rudra-a27056285"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff7a5c?style=for-the-badge&labelColor=161320" alt="LinkedIn"></a>
   <a href="mailto:rudradudhat.ce@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-f6c453?style=for-the-badge&labelColor=161320" alt="Email"></a>
 </p>
 
