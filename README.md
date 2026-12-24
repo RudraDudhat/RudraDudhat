@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Rudra Dudhat, Java backend developer, open to SDE roles">
+<a href="#featured-projects"><img src="./banner.svg" width="100%" alt="Rudra Dudhat, Java backend developer, open to SDE roles"></a>
 
 <p align="center">
   <a href="https://linkedin.com/in/dudhat-rudra"><img src="https://img.shields.io/badge/LinkedIn-Connect-ff7a5c?style=for-the-badge&labelColor=161320" alt="LinkedIn"></a>
@@ -46,9 +46,9 @@ During my internship, I built REST APIs used by **1,000+ students and 100+ facul
 
 | | |
 |---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,nodejs,express" height="40" alt="Java, Spring, Hibernate, Kafka, Node.js, Express"> |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis"> |
-| **Frontend and tools** | <img src="https://skillicons.dev/icons?i=react,js,docker,git,postman" height="40" alt="React, JavaScript, Docker, Git, Postman"> |
+| **Backend** | <a href="#tech-stack"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,nodejs,express" height="40" alt="Java, Spring, Hibernate, Kafka, Node.js, Express"></a> |
+| **Data** | <a href="#tech-stack"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" height="40" alt="PostgreSQL, MySQL, MongoDB, Redis"></a> |
+| **Frontend and tools** | <a href="#tech-stack"><img src="https://skillicons.dev/icons?i=react,js,docker,git,postman" height="40" alt="React, JavaScript, Docker, Git, Postman"></a> |
 
 ## Highlights
 
