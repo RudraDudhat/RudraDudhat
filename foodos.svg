@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>FoodOs sends live orders between the counter and the kitchen</title>
+<style>
+.lane { stroke-dasharray: 4 8; animation: lane .8s linear infinite; }
+.back { animation-direction: reverse; }
+.box { animation: box 1.2s ease-out infinite; }
+@keyframes lane { to { stroke-dashoffset: -24; } }
+@keyframes box { 0% { fill: #6b4a2f; stroke: #f6c453; } 60%, 100% { fill: #2b2338; stroke: #6a5c80; } }
+@media (prefers-reduced-motion: reduce) { svg * { animation: none !important; } .move { display: none; } }
+</style>
+<rect width="600" height="220" rx="14" fill="#161320"/>
+<text x="36" y="58" font-size="34" font-weight="700" fill="#f6f1ea">FoodOs</text>
+<text x="36" y="88" font-size="19" fill="#b9afc6">Live orders from the counter to the kitchen</text>
+<g fill="none" stroke="#8a7aa3" stroke-width="2"><path class="lane" d="M156 140H444"/><path class="lane back" d="M156 176H444"/></g>
+<g class="move"><rect x="-17" y="-12" width="34" height="24" rx="4" fill="#ff7a5c"/><path d="M-10 -4H10M-10 4H4" stroke="#2a100a" stroke-width="2.5"/><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M96 140H504"/></g>
+<g class="move"><rect x="-17" y="-12" width="34" height="24" rx="4" fill="#ff7a5c"/><path d="M-10 -4H10M-10 4H4" stroke="#2a100a" stroke-width="2.5"/><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M96 140H504"/></g>
+<circle class="move" r="6" fill="#f6c453"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M504 176H96"/></circle>
+<circle class="move" r="6" fill="#f6c453"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M504 176H96"/></circle>
+<g fill="#2b2338" stroke="#6a5c80" stroke-width="2"><rect class="box" x="36" y="118" width="120" height="78" rx="8" style="animation-delay:.81s"/><rect class="box" x="444" y="118" width="120" height="78" rx="8" style="animation-delay:.75s"/></g>
+<g font-size="20" text-anchor="middle" fill="#f6f1ea"><text x="96" y="164">Counter</text><text x="504" y="164">Kitchen</text></g>
+</svg>
